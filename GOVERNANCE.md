@@ -1,49 +1,49 @@
-# Project Governance
+# Gouvernance du projet
 
-This document describes the default governance model for this project.
+Ce document décrit le modèle de gouvernance par défaut de ce projet.
 
-## Roles
+## Rôles
 
-### Users
+### Utilisateurs
 
-Users rely on the project and may report bugs, request features, or participate in discussions.
+Les utilisateurs s'appuient sur le projet et peuvent signaler des bugs, demander des fonctionnalités ou participer aux discussions.
 
-### Contributors
+### Contributeurs
 
-Contributors submit issues, documentation improvements, tests, code changes, or reviews.
+Les contributeurs soumettent des issues, des améliorations de documentation, des tests, des modifications de code ou des revues.
 
-### Maintainers
+### Mainteneurs
 
-Maintainers are responsible for project direction, review, releases, security handling, and moderation.
+Les mainteneurs sont responsables de la direction du projet, des revues, des versions, de la gestion de la sécurité et de la modération.
 
-## Decision Making
+## Prise de décision
 
-Maintainers try to make decisions transparently and based on project goals, maintainability, security, user impact, and contributor feedback.
+Les mainteneurs s'efforcent de prendre des décisions de manière transparente en se basant sur les objectifs du projet, la maintenabilité, la sécurité, l'impact sur les utilisateurs et les retours des contributeurs.
 
-For routine changes, approval through the normal pull request process is sufficient.
+Pour les modifications courantes, l'approbation via le processus normal de pull request est suffisante.
 
-For major changes, maintainers may request a design discussion or proposal before implementation.
+Pour les modifications majeures, les mainteneurs peuvent demander une discussion ou une proposition de conception avant l'implémentation.
 
-## Pull Request Merging
+## Fusion des pull requests
 
-Pull requests may be merged when:
+Les pull requests peuvent être fusionnées lorsque :
 
-- Required reviews are approved.
-- Required status checks pass.
-- Required conversations are resolved.
-- The change is aligned with the project scope.
-- Documentation and tests are updated when needed.
+- Les revues requises sont approuvées.
+- Les vérifications de statut requises passent.
+- Les conversations requises sont résolues.
+- La modification est alignée avec la portée du projet.
+- La documentation et les tests sont mis à jour si nécessaire.
 
-Maintainers may close pull requests that are out of scope, inactive, unsafe, or not maintainable.
+Les mainteneurs peuvent fermer les pull requests qui sont hors de portée, inactives, non sécurisées ou non maintenables.
 
-## Releases
+## Versions
 
-Releases are created by maintainers. Release notes should summarize notable changes, bug fixes, security updates, and breaking changes.
+Les versions sont créées par les mainteneurs. Les notes de version doivent résumer les modifications notables, les corrections de bugs, les mises à jour de sécurité et les modifications incompatibles.
 
-## Security
+## Sécurité
 
-Security reports are handled according to `SECURITY.md`.
+Les rapports de sécurité sont traités conformément à `SECURITY.md`.
 
-## Changes to Governance
+## Modifications de la gouvernance
 
-This governance model may evolve as the project grows. Changes should be proposed through a pull request.
+Ce modèle de gouvernance peut évoluer au fur et à mesure que le projet grandit. Les modifications doivent être proposées via une pull request.

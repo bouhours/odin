@@ -1,34 +1,34 @@
 ## Description
 
-<!-- Describe what this pull request changes and why. -->
+<!-- Décrivez ce que cette pull request modifie et pourquoi. -->
 
-## Related Issue
+## Issue associée
 
-<!-- Link related issue(s), for example: Fixes #123 -->
+<!-- Liez la ou les issues associées, par exemple : Fixes #123 -->
 
-## Type of Change
+## Type de modification
 
-- [ ] Bug fix
-- [ ] New feature
-- [ ] Breaking change
-- [ ] Documentation update
-- [ ] Refactoring
+- [ ] Correction de bug
+- [ ] Nouvelle fonctionnalité
+- [ ] Modification incompatible
+- [ ] Mise à jour de la documentation
+- [ ] Refactorisation
 - [ ] Tests
 - [ ] Build / CI / maintenance
 
-## Checklist
+## Liste de vérification
 
-- [ ] I have read the contributing guidelines.
-- [ ] This pull request is focused and does not include unrelated changes.
-- [ ] I have added or updated tests where appropriate.
-- [ ] I have updated documentation where appropriate.
-- [ ] I have run the relevant checks locally, if available.
-- [ ] I have noted breaking changes, if any.
+- [ ] J'ai lu le guide de contribution.
+- [ ] Cette pull request est ciblée et n'inclut pas de modifications non liées.
+- [ ] J'ai ajouté ou mis à jour les tests si nécessaire.
+- [ ] J'ai mis à jour la documentation si nécessaire.
+- [ ] J'ai exécuté les vérifications localement, si disponibles.
+- [ ] J'ai noté les modifications incompatibles, le cas échéant.
 
-## Screenshots / Examples
+## Captures d'écran / Exemples
 
-<!-- Add screenshots, logs, CLI output, or examples when useful. -->
+<!-- Ajoutez des captures d'écran, logs, sorties CLI ou exemples si utile. -->
 
-## Additional Notes
+## Notes supplémentaires
 
-<!-- Anything reviewers should know? -->
+<!-- Y a-t-il quelque chose que les relecteurs devraient savoir ? -->

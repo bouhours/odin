@@ -1,20 +1,25 @@
 ---
-name: Feature request
-about: Suggest an idea for this project
+name: Demande de fonctionnalité
+about: Suggérer une idée pour ce projet
 title: ''
 labels: ''
 assignees: ''
-
 ---
 
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+## Votre demande de fonctionnalité est-elle liée à un problème ?
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+Décrivez le problème de manière claire et concise.
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
+Par exemple : « Je rencontre systématiquement des difficultés lorsque [...] »
 
-**Additional context**
-Add any other context or screenshots about the feature request here.
+## Solution souhaitée
+
+Décrivez de manière claire et concise la solution ou le comportement que vous souhaitez obtenir.
+
+## Solutions alternatives envisagées
+
+Décrivez de manière claire et concise les solutions alternatives ou les autres fonctionnalités que vous avez envisagées.
+
+## Informations complémentaires
+
+Ajoutez ici toute autre information ou capture d’écran utile à la compréhension de votre demande de fonctionnalité.

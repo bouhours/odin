@@ -2,14 +2,14 @@
 
 La plateforme Odin est un ensemble d'outils permettant de faciliter la gestion d'un département en IUT. Cette plateforme permet aux différents acteurs d'un IUT (étudiant, enseignant, administratif) de gagner du temps dans les différents besoins qui peuvent s'offrir à eux.
 
-## Contributing
+## Contribuer
 
-Contributions are welcome.
+Les contributions sont les bienvenues.
 
-Before opening an issue or pull request, please read:
+Avant d'ouvrir une issue ou une pull request, veuillez lire :
 
-- [Contributing Guidelines](CONTRIBUTING.md)
-- [Code of Conduct](CODE_OF_CONDUCT.md)
-- [Security Policy](SECURITY.md)
+- [Guide de contribution](CONTRIBUTING.md)
+- [Code de conduite](CODE_OF_CONDUCT.md)
+- [Politique de sécurité](SECURITY.md)
 
-Bug reports and feature requests should use the provided GitHub issue templates.
+Les rapports de bugs et les demandes de fonctionnalités doivent utiliser les modèles d'issues GitHub fournis.

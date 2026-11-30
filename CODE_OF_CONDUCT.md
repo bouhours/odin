@@ -1,51 +1,51 @@
-# Code of Conduct
+# Code de conduite
 
-## Our Pledge
+## Notre engagement
 
-We are committed to providing a welcoming, respectful, and harassment-free environment for everyone participating in this project.
+Nous nous engageons à fournir un environnement accueillant, respectueux et sans harcèlement pour tous ceux qui participent à ce projet.
 
-We welcome contributors regardless of experience level, background, identity, nationality, language, disability, age, or perspective.
+Nous accueillons les contributeurs indépendamment de leur niveau d'expérience, de leur origine, de leur identité, de leur nationalité, de leur langue, de leur handicap, de leur âge ou de leur perspective.
 
-## Expected Behavior
+## Comportement attendu
 
-Participants are expected to:
+Les participants sont censés :
 
-- Be respectful and considerate.
-- Communicate constructively.
-- Give and receive feedback gracefully.
-- Focus on what is best for the project and its users.
-- Acknowledge mistakes and learn from them.
-- Respect maintainers' time and decisions.
+- Être respectueux et courtois.
+- Communiquer de manière constructive.
+- Donner et recevoir des retours avec élégance.
+- Se concentrer sur ce qui est le mieux pour le projet et ses utilisateurs.
+- Reconnaître les erreurs et en tirer des leçons.
+- Respecter le temps et les décisions des mainteneurs.
 
-## Unacceptable Behavior
+## Comportement inacceptable
 
-Unacceptable behavior includes, but is not limited to:
+Les comportements inacceptables incluent, sans s'y limiter :
 
-- Harassment, intimidation, threats, or personal attacks.
-- Discriminatory or derogatory language.
-- Trolling, insults, or sustained disruption.
-- Publishing private information without permission.
-- Repeatedly ignoring maintainer guidance.
-- Any conduct that would reasonably be considered inappropriate in a professional setting.
+- Le harcèlement, l'intimidation, les menaces ou les attaques personnelles.
+- Le langage discriminatoire ou désobligeant.
+- Le trolling, les insultes ou les perturbations continues.
+- La publication d'informations privées sans permission.
+- Ignorer de manière répétée les directives des mainteneurs.
+- Tout comportement qui serait raisonnablement considéré comme inapproprié dans un cadre professionnel.
 
-## Enforcement
+## Application
 
-Project maintainers are responsible for clarifying and enforcing standards of acceptable behavior.
+Les mainteneurs du projet sont responsables de clarifier et d'appliquer les normes de comportement acceptable.
 
-Maintainers may take appropriate action in response to unacceptable behavior, including:
+Les mainteneurs peuvent prendre les mesures appropriées en réponse à un comportement inacceptable, incluant :
 
-- A private or public warning.
-- Temporary restriction from participating.
-- Closing or locking issues and pull requests.
-- Temporary or permanent ban from the project community.
-- Reporting behavior to GitHub or other relevant platforms when appropriate.
+- Un avertissement privé ou public.
+- Une restriction temporaire de participation.
+- La fermeture ou le verrouillage d'issues et de pull requests.
+- Un bannissement temporaire ou permanent de la communauté du projet.
+- Le signalement du comportement à GitHub ou d'autres plateformes pertinentes si approprié.
 
-## Reporting
+## Signalement
 
-If you experience or witness unacceptable behavior, please contact the maintainers using the private reporting channel listed in the repository documentation or security policy.
+Si vous subissez ou êtes témoin d'un comportement inacceptable, veuillez contacter les mainteneurs en utilisant le canal de signalement privé listé dans la documentation du dépôt ou la politique de sécurité.
 
-Reports will be reviewed as promptly and fairly as possible. Maintainers will respect privacy and confidentiality where reasonable and appropriate.
+Les rapports seront examinés aussi rapidement et équitablement que possible. Les mainteneurs respecteront la vie privée et la confidentialité dans la mesure du raisonnable et de l'approprié.
 
-## Scope
+## Portée
 
-This Code of Conduct applies to all project spaces, including issues, pull requests, discussions, documentation, community chat, events, and any public representation of the project.
+Ce Code de conduite s'applique à tous les espaces du projet, incluant les issues, les pull requests, les discussions, la documentation, le chat de la communauté, les événements et toute représentation publique du projet.
