@@ -1,189 +1,154 @@
-# Contributing Guidelines
+# Guide de contribution
 
-Thank you for your interest in contributing to this project. Contributions are welcome, whether they are bug reports, documentation improvements, feature proposals, tests, refactoring, or code changes.
+Merci de l’intérêt que vous portez à ce projet. Toutes les contributions sont les bienvenues, qu’il s’agisse de signalements de bugs, d’améliorations de la documentation, de propositions de fonctionnalités, de tests, de refactorisation ou de modifications du code.
 
-Please read these guidelines before opening an issue or pull request. They help maintainers review contributions efficiently and keep the project healthy.
+Veuillez lire ces directives avant d’ouvrir une issue ou une pull request. Elles permettent aux mainteneurs d’examiner efficacement les contributions et contribuent à la bonne santé du projet.
 
-## Table of Contents
+## Table des matières
 
-- [Code of Conduct](#code-of-conduct)
-- [Before You Start](#before-you-start)
-- [Reporting Bugs](#reporting-bugs)
-- [Requesting Features](#requesting-features)
-- [Submitting Pull Requests](#submitting-pull-requests)
-- [Branch Naming](#branch-naming)
-- [Commit Messages](#commit-messages)
-- [Development Workflow](#development-workflow)
-- [Tests and Quality Checks](#tests-and-quality-checks)
+- [Code de conduite](#code-de-conduite)
+- [Avant de commencer](#avant-de-commencer)
+- [Signaler des bugs](#signaler-des-bugs)
+- [Proposer des fonctionnalités](#proposer-des-fonctionnalités)
+- [Soumettre des pull requests](#soumettre-des-pull-requests)
+- [Nommer les branches](#nommer-les-branches)
+- [Rédiger les messages de commit](#rédiger-les-messages-de-commit)
+- [Flux de travail de développement](#flux-de-travail-de-développement)
 - [Documentation](#documentation)
-- [Security Issues](#security-issues)
-- [Maintainer Review Process](#maintainer-review-process)
+- [Problèmes de sécurité](#problèmes-de-sécurité)
+- [Processus de revue par les mainteneurs](#processus-de-revue-par-les-mainteneurs)
 
-## Code of Conduct
+## Code de conduite
 
-By participating in this project, you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md). Please be respectful, constructive, and collaborative.
+En participant à ce projet, vous acceptez de respecter notre [code de conduite](CODE_OF_CONDUCT.md). Nous vous demandons de faire preuve de respect, d’adopter une attitude constructive et de favoriser la collaboration.
 
-## Before You Start
+## Avant de commencer
 
-Before creating an issue or pull request:
+Avant de créer une issue ou une pull request :
 
-1. Search existing issues and pull requests to avoid duplicates.
-2. Make sure your change is aligned with the scope of the project.
-3. For large changes, open an issue first to discuss the proposal with maintainers.
-4. Do not open public issues for security vulnerabilities. See [Security Issues](#security-issues).
+1. Recherchez parmi les issues et les pull requests existantes afin d’éviter les doublons.
+2. Assurez-vous que votre modification correspond au périmètre du projet.
+3. Pour toute modification importante, ouvrez d’abord une issue afin d’échanger sur votre proposition avec les mainteneurs.
+4. Ne créez pas d’issue publique pour signaler une vulnérabilité de sécurité. Consultez la section [Problèmes de sécurité](#problèmes-de-sécurité).
 
-## Reporting Bugs
+## Signaler des bugs
 
-When reporting a bug, please include:
+Lorsque vous signalez un bug, veuillez fournir les éléments suivants :
 
-- A clear and descriptive title.
-- The version, commit, or release you are using.
-- Your operating system and relevant environment details.
-- Steps to reproduce the issue.
-- The expected behavior.
-- The actual behavior.
-- Logs, stack traces, screenshots, or minimal reproduction examples when possible.
+- un titre clair et descriptif ;
+- la version, le commit ou la version publiée que vous utilisez ;
+- votre système d’exploitation et les informations utiles concernant votre environnement ;
+- les étapes permettant de reproduire le problème ;
+- le comportement attendu ;
+- le comportement réellement observé ;
+- si possible, les journaux, les traces d’appels, les captures d’écran ou un exemple minimal permettant de reproduire le problème.
 
-A good bug report helps maintainers reproduce and fix the issue faster.
+Un rapport de bug bien rédigé permet aux mainteneurs de reproduire et de corriger le problème plus rapidement.
 
-## Requesting Features
+## Proposer des fonctionnalités
 
-Feature requests are welcome. Please explain:
+Les propositions de fonctionnalités sont les bienvenues. Veuillez expliquer :
 
-- The problem or use case you are trying to solve.
-- Why this feature belongs in the project.
-- Any alternatives or workarounds you considered.
-- Whether you are willing to help implement or test it.
+- le problème que vous cherchez à résoudre ou le cas d’usage concerné ;
+- pourquoi cette fonctionnalité devrait être intégrée au projet ;
+- les solutions alternatives ou les moyens de contournement que vous avez envisagés ;
+- si vous êtes disposé à participer à son implémentation ou à ses tests.
 
-Please avoid opening pull requests for major features before discussing them in an issue.
+Évitez d’ouvrir une pull request pour une fonctionnalité importante avant d’en avoir discuté dans une issue.
 
-## Submitting Pull Requests
+## Soumettre des pull requests
 
-Pull requests should be focused, reviewable, and linked to an issue when possible.
+Les pull requests doivent porter sur un objectif précis, être faciles à examiner et, si possible, être associées à une issue.
 
-Before opening a pull request:
+Avant d’ouvrir une pull request :
 
-1. Fork the repository.
-2. Create a dedicated branch from `main`.
-3. Make your changes in small, logical commits.
-4. Add or update tests when relevant.
-5. Update documentation when behavior changes.
-6. Run the project checks locally if available.
-7. Open a pull request against `main`.
+1. Faites un fork du dépôt
+2. Créez une branche dédiée à partir de `main`.
+2. Apportez vos modifications sous la forme de petits commits cohérents.
+3. Ajoutez ou mettez à jour les tests lorsque cela est nécessaire.
+4. Mettez à jour la documentation en cas de modification du comportement.
+5. Exécutez localement les contrôles du projet, s’ils sont disponibles.
+6. Ouvrez une pull request vers la branche `main`.
 
-A pull request should include:
+La pull request doit comporter :
 
-- A clear description of the change.
-- A link to the related issue, if any.
-- Screenshots or examples for user-facing changes.
-- Notes about breaking changes, migrations, or compatibility concerns.
-
-## Branch Naming
-
-Use short, descriptive branch names:
+- une description claire de la modification ;
+- un lien vers l’issue correspondante, le cas échéant ;
+- des captures d’écran ou des exemples pour les modifications visibles par les utilisateurs ;
+- des précisions concernant les changements incompatibles, les migrations nécessaires ou les éventuels messages de commit clairs. Privilégiez le format suivant :
 
 ```text
-feature/add-export
-fix/login-error
-docs/update-installation
-refactor/config-loader
-test/add-api-coverage
-chore/update-dependencies
+[type] description courte
 ```
 
-Avoid vague names such as `changes`, `fix`, `work`, or `update`.
-
-## Commit Messages
-
-Use clear commit messages. Prefer the following format:
+Types recommandés :
 
 ```text
-type: short description
+[FEATURE]   ajout d’une fonctionnalité
+[FIX]       correction d’un bug
+[DOC]       modification de la documentation uniquement
+[FRONT]     modification de la mise en forme uniquement
+[REFACTOR]  modification du code sans correction de bug ni ajout de fonctionnalité
+[TEST]      ajout ou mise à jour de tests
+[CHORE]     tâche de maintenance
+[PERF]      amélioration des performances
+[REVERT]    annulation d’une modification précédente
 ```
 
-Recommended types:
+Exemples :
 
 ```text
-feat:     new feature
-fix:      bug fix
-docs:     documentation only
-style:    formatting only
-refactor: code change that neither fixes a bug nor adds a feature
-test:     tests added or updated
-chore:    maintenance work
-ci:       continuous integration changes
-build:    build system or dependency changes
-perf:     performance improvement
-revert:   revert a previous change
+[FIX] gérer l’absence du fichier de configuration
+[FEATURE] ajouter une option d’exportation JSON
+[DOC] clarifier les étapes d’installation
+[TEST] couvrir les cas limites de l’analyseur
 ```
 
-Examples:
+Il est possible d'agrémenter son message avec une gitmoji, mais uniquement si elle est positionnée avant le type.
 
-```text
-fix: handle missing configuration file
-feat: add JSON export option
-docs: clarify installation steps
-test: add coverage for parser edge cases
-```
+## Flux de travail de développement
 
-## Development Workflow
-
-A typical workflow is:
+Voici un exemple de flux de travail :
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/odin.git
+git clone https://github.com/[...]/odin
 cd odin
 git checkout -b fix/short-description
-# make changes
-# run tests/checks
-git commit -m "fix: short description"
+
+# Apporter les modifications
+# Exécuter les tests et les contrôles
+
+git commit -m "[FIX] description courte"
 git push origin fix/short-description
 ```
 
-Then open a pull request on GitHub.
-
-## Tests and Quality Checks
-
-If the project provides automated checks, please run them before submitting a pull request.
-
-Examples may include:
-
-```bash
-# Examples only; adapt to this project
-npm test
-npm run lint
-pytest
-cargo test
-go test ./...
-```
-
-Pull requests may be blocked until required checks pass.
+Ouvrez ensuite une pull request sur GitHub.
 
 ## Documentation
 
-Please update documentation when your change affects:
+Veuillez mettre à jour la documentation lorsque votre modification concerne :
 
-- Installation steps.
-- Configuration.
-- Public APIs.
-- User-visible behavior.
-- Command-line options.
-- Security or deployment guidance.
+- la procédure d’installation ;
+- la configuration ;
+- les API publiques ;
+- le comportement visible par les utilisateurs ;
+- les options de la ligne de commande ;
+- les recommandations relatives à la sécurité ou au déploiement.
 
-## Security Issues
+## Problèmes de sécurité
 
-Do not report security vulnerabilities in public issues. Please follow the instructions in [SECURITY.md](SECURITY.md).
+Ne signalez pas les vulnérabilités de sécurité dans des issues publiques. Veuillez suivre les instructions fournies dans le fichier [SECURITY.md](SECURITY.md).
 
-## Maintainer Review Process
+## Processus de revue par les mainteneurs
 
-Maintainers may ask for changes before merging. Please keep discussions focused and respectful.
+Les mainteneurs peuvent demander des modifications avant de fusionner une pull request. Veuillez veiller à ce que les échanges restent ciblés et respectueux.
 
-A pull request may be closed if it:
+Une pull request peut être fermée si elle :
 
-- Is out of scope for the project.
-- Duplicates existing work.
-- Cannot be reviewed due to missing information.
-- Introduces unacceptable maintenance, security, or compatibility risks.
-- Remains inactive after requested changes for an extended period.
+- ne correspond pas au périmètre du projet ;
+- fait double emploi avec un travail existant ;
+- ne peut pas être examinée en raison d’informations manquantes ;
+- introduit des risques inacceptables en matière de maintenance, de sécurité ou de compatibilité ;
+- reste inactive pendant une période prolongée après une demande de modification.
 
-Thank you for helping improve this project.
+Merci de contribuer à l’amélioration de ce projet.

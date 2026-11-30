@@ -1,34 +1,34 @@
 # Support
 
-Thank you for using this project.
+Merci d'utiliser ce projet.
 
-## Getting Help
+## Obtenir de l'aide
 
-Before opening a new issue, please:
+Avant d'ouvrir une nouvelle issue, veuillez :
 
-1. Read the README and documentation.
-2. Search existing issues and discussions.
-3. Check whether your problem is already fixed in the latest version.
+1. Lire le README et la documentation.
+2. Rechercher dans les issues et discussions existantes.
+3. Vérifier si votre problème est déjà corrigé dans la dernière version.
 
-## Where to Ask
+## Où poser vos questions
 
-- Bug reports: use the bug report issue template.
-- Feature requests: use the feature request issue template.
-- General questions: use GitHub Discussions if enabled, or open a question issue.
-- Security vulnerabilities: follow the instructions in `SECURITY.md`.
+- Rapports de bugs : utilisez le modèle d'issue de rapport de bug.
+- Demandes de fonctionnalités : utilisez le modèle d'issue de demande de fonctionnalité.
+- Questions générales : utilisez GitHub Discussions si activé, ou ouvrez une issue de type question.
+- Vulnérabilités de sécurité : suivez les instructions dans `SECURITY.md`.
 
-## What to Include
+## Quoi inclure
 
-When asking for help, include:
+Lorsque vous demandez de l'aide, incluez :
 
-- Project version or commit SHA.
-- Operating system and environment.
-- Configuration details relevant to the issue.
-- Steps to reproduce.
-- Logs or error messages.
-- What you expected to happen.
-- What actually happened.
+- La version du projet ou le SHA du commit.
+- Le système d'exploitation et l'environnement.
+- Les détails de configuration pertinents au problème.
+- Les étapes pour reproduire.
+- Les logs ou messages d'erreur.
+- Ce que vous attendiez qu'il se passe.
+- Ce qui s'est réellement passé.
 
-## Scope of Support
+## Portée du support
 
-Maintainers and contributors may provide help on a best-effort basis. There is no guaranteed response time unless a separate support agreement exists.
+Les mainteneurs et contributeurs peuvent fournir de l'aide au mieux de leurs capacités. Il n'y a pas de temps de réponse garanti sauf si un accord de support séparé existe.
