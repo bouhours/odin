@@ -35,7 +35,6 @@ abstract class OdinAuthenticator extends Authenticator
 
     public function saveAsSession(array $data): void
     {
-        parent::saveAsSession($data);
         $_SESSION["WHOAMI"]["LOGIN"] = $data['attributes']['uid'];
         $_SESSION["WHOAMI"]["CLIENT_IP"] = $data['attributes']['clientIpAddress'];
         $_SESSION["WHOAMI"]["EMPLOYEE_ID"] = $data['attributes']['supannEmpId'];

@@ -41,6 +41,7 @@ class UcaAuthenticator extends OdinAuthenticator
             if (isset($_SESSION['bfmw_cas_auth_result']) && is_array($_SESSION['bfmw_cas_auth_result'])) {
                 $casUser = $_SESSION['bfmw_cas_auth_result'];
                 unset($_SESSION['bfmw_cas_auth_result']);
+                unset($_SESSION['WHOAMI']);
             } else {
                 try {
                     $casUser = new SimpleCAS()->authenticate(
