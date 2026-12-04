@@ -20,7 +20,7 @@ class Perso extends Application
      */
     public function run(): void
     {
-        $this->makeGenerator("bfmw\\generators\\OverallHeader",[$this]);
+        $this->makeGenerator("bfmw\\generators\\OverallHeader",[$this,true,true,__DIR__,"../odin_v2"]);
         $this->makeGenerator("perso\\generators\\Menu",[$this]);
         $this->makeGenerator("perso\\generators\\".$_SESSION[$this->sessionPage],[$this]);
         $this->makeGenerator("bfmw\\generators\\OverallFooter",[$this]);

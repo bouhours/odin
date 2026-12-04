@@ -28,7 +28,7 @@ class UcaAuthenticator extends OdinAuthenticator
      */
     public function authenticate(): array|false
     {
-        if ($_SERVER['SERVER_NAME'] == getenv("LOCALHOST")) {
+        if ($_SERVER['SERVER_NAME'] !== getenv("LOCALHOST")) {
             $cas_host = 'ent.uca.fr';
             $cas_context = '/cas';
             $cas_port = 443;
