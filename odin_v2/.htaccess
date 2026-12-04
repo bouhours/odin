@@ -1,7 +1,3 @@
-<FilesMatch "\.env">
-    Require all denied
-</FilesMatch>
-
-<FilesMatch "^(?!.*\.(php|jpg|jpeg|png|gif|webp|svg|ico|css|js)$).+$">
+<FilesMatch "^(?!.*\.(jpg|jpeg|png|gif|webp|svg|ico)$).+$">
     Require all denied
 </FilesMatch>
