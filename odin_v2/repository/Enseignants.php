@@ -20,6 +20,9 @@ class Enseignants extends OdinRepository
      */
     public function bindEnseignant(array $binding): bool
     {
+        if (empty($binding['value'])) {
+            return false;
+        }
         $req = "UPDATE common_enseignant SET {$binding['field']}='{$binding['value']}' WHERE ENS_ID={$binding['where']}";
         return $this->connector->execRequest($req);
     }
