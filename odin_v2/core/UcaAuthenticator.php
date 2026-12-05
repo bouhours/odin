@@ -60,7 +60,15 @@ class UcaAuthenticator extends OdinAuthenticator
             if (session_status() !== PHP_SESSION_ACTIVE) {
                 session_start();
             }
-            $casUser["user"] = getenv("USER_DEV");
+            $casUser['user'] = getenv("USER_DEV");
+            $casUser['attributes']['uid'] = getenv("USER_DEV");
+            $casUser['attributes']['clientIpAddress'] = "DEV";
+            $casUser['attributes']['supannEmpId'] = "DEV";
+            $casUser['attributes']['mail'] = "DEV";
+            $casUser['attributes']['givenName'] = "DEV";
+            $casUser['attributes']['cn'] = "DEV";
+            $casUser['attributes']['sn'] = "DEV";
+            $casUser['attributes']['eduPersonPrimaryAffiliation'] = "DEV";
         }
 
         return $casUser;
