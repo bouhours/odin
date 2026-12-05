@@ -1,9 +1,9 @@
 /*M!999999\- enable the sandbox mode */ 
--- MariaDB dump 10.19-11.4.9-MariaDB, for Win64 (AMD64)
+-- MariaDB dump 10.19  Distrib 10.11.14-MariaDB, for debian-linux-gnu (x86_64)
 --
 -- Host: localhost    Database: odin_v2
 -- ------------------------------------------------------
--- Server version	11.4.9-MariaDB
+-- Server version	10.11.14-MariaDB-0ubuntu0.24.04.1
 
 /*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
 /*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
@@ -13,13 +13,13 @@
 /*!40103 SET TIME_ZONE='+00:00' */;
 /*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
 /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
-/*M!100616 SET @OLD_NOTE_VERBOSITY=@@NOTE_VERBOSITY, NOTE_VERBOSITY=0 */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
 --
 -- Current Database: `odin_v2`
 --
 
-CREATE DATABASE /*!32312 IF NOT EXISTS*/ `odin_v2` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci */;
+CREATE DATABASE /*!32312 IF NOT EXISTS*/ `odin_v2` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci */;
 
 USE `odin_v2`;
 
@@ -30,7 +30,7 @@ USE `odin_v2`;
 LOCK TABLES `common_enseignant` WRITE;
 /*!40000 ALTER TABLE `common_enseignant` DISABLE KEYS */;
 INSERT INTO `common_enseignant` VALUES
-(1,'BOUHOURS Cédric','cebouhou');
+(1,'BOUHOURS Cédric','BOUHOURS','Cédric','cebouhou',NULL,NULL,NULL,NULL);
 /*!40000 ALTER TABLE `common_enseignant` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -40,8 +40,6 @@ UNLOCK TABLES;
 
 LOCK TABLES `common_enseignant_autorisation` WRITE;
 /*!40000 ALTER TABLE `common_enseignant_autorisation` DISABLE KEYS */;
-INSERT INTO `common_enseignant_autorisation` VALUES
-(1,1);
 /*!40000 ALTER TABLE `common_enseignant_autorisation` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -51,6 +49,6 @@ UNLOCK TABLES;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
-/*M!100616 SET NOTE_VERBOSITY=@OLD_NOTE_VERBOSITY */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-04  9:41:04
+-- Dump completed on 2026-12-05  9:48:47

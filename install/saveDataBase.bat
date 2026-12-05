@@ -1,2 +1,2 @@
-C:\wamp64\bin\mariadb\mariadb11.4.9\bin\mysqldump.exe --defaults-extra-file=C:\Users\cedric\.my.cnf  --result-file=C:\Users\cedric\Documents\Progs\PHP\odin_v2\install\structure.sql -d --single-transaction --add-drop-database -B odin_v2
-C:\wamp64\bin\mariadb\mariadb11.4.9\bin\mysqldump.exe --defaults-extra-file=C:\Users\cedric\.my.cnf  --result-file=C:\Users\cedric\Documents\Progs\PHP\odin_v2\install\data.sql -t --single-transaction -B odin_v2
+C:\wamp64\bin\mariadb\mariadb11.4.9\bin\mysqldump.exe --result-file=structure.sql -d --single-transaction --add-drop-database -B odin_v2
+C:\wamp64\bin\mariadb\mariadb11.4.9\bin\mysqldump.exe --result-file=data.sql -t --single-transaction -B odin_v2
