@@ -11,22 +11,31 @@
 namespace perso\core;
 
 use odin_v2\core\UcaAuthenticator;
+use Override;
 
+/**
+ * Authenticates a user through the parent CAS authenticator and validates that
+ * the authenticated account can be resolved to a valid ENS identifier.
+ *
+ * The authentication fails when the parent authenticator fails or when no valid
+ * ENS identifier is found for the authenticated user.
+ */
 class PersoAuthenticator extends UcaAuthenticator
 {
 
+    /**
+     * Authenticates the current user and resolves the associated ENS identifier.
+     *
+     * @return array|false Authentication result data on success, or false if authentication or identification fails.
+     */
+    #[Override]
     public function authenticate(): array|false
     {
         $casResult = parent::authenticate();
         if ($casResult === false) {
             return false;
         }
-        $odinResult = parent::identification($casResult["user"]);
-        foreach ($odinResult as $user) {
-            define("CURRENT_ID", $user["ENS_ID"]);
-            return $casResult;
-        }
-        define("CURRENT_ID", -2);
-        return false;
+        define("CURRENT_ID", parent::identification($casResult["user"])["ENS_ID"]??-2);
+        return CURRENT_ID==-2?false:$casResult;
     }
 }

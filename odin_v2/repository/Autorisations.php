@@ -10,24 +10,36 @@
 
 namespace odin_v2\repository;
 
+use Override;
+
 class Autorisations extends OdinRepository
 {
+    /**
+     * Récupère les informations d'identité de l'enseignant courant ainsi que ses autorisations associées.
+     *
+     * @return array Données d'identité et d'autorisation de l'enseignant courant.
+     */
     public function getIdentite() : array
     {
         $sql = "SELECT *
                 FROM common_enseignant
                 LEFT JOIN common_enseignant_autorisation ON (ENS_ID=AUTH_ENS_ID)
                 WHERE ENS_ID = ".CURRENT_ID;
-        return $this->connector->getData($sql);
+        return $this->connector->getFirstData($sql);
     }
 
+    /**
+     * Récupère les informations de l'enseignant correspondant au login fourni.
+     *
+     * @param string $login Login de l'enseignant à rechercher.
+     * @return array Données de l'enseignant correspondant au login fourni.
+     */
     public function identifier(string $login) : array
     {
         $req = "SELECT *
                 FROM common_enseignant
                 WHERE ENS_LOGIN = '$login'";
-        return $this->connector->getData($req);
+        return $this->connector->getFirstData($req);
 
     }
-
 }

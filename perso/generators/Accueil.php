@@ -11,6 +11,8 @@
 namespace perso\generators;
 
 
+use bfmw\Application;
+use odin_v2\repository\Autorisations;
 use perso\Perso;
 use bfmw\core\PageGenerator;
 use bfmw\templating\Templating;
@@ -23,7 +25,32 @@ class Accueil extends PageGenerator
         parent::__construct(new Templating("accueil", "accueil.html"));
         $application->getAuthenticators()->breakSession();
         $this->engine->affectToHTML($_SESSION['WHOAMI']);
-        $this->engine->affectToHTML(["IS_ADMIN" => $application->getAuthenticators()->isAdmin()]);
+        $this->engine->affectToHTML(new Autorisations()->getIdentite());
+        $this->engine->affectToHTML([
+            "IS_ADMIN" => $application->getAuthenticators()->isAdmin(),
+            "TOKEN_CSRF_PARAM" => Application::$globalHelpers->csrf->generateInline("param","modifierFicheIdentite", false),
+            "BFMW_FAMILLE_BINDING" => Application::$globalHelpers->paramGenerator->generateInline("param",array(
+                "where" => CURRENT_ID,
+                "field" => "ENS_NOM_DE_FAMILLE",
+                "tag" => "ens_modification"
+            ),false),
+            "BFMW_PRENOM_BINDING" => Application::$globalHelpers->paramGenerator->generateInline("param",array(
+                "where" => CURRENT_ID,
+                "field" => "ENS_PRENOM",
+                "tag" => "ens_modification"
+            ),false),
+            "BFMW_NOM_BINDING" => Application::$globalHelpers->paramGenerator->generateInline("param",array(
+                "where" => CURRENT_ID,
+                "field" => "ENS_NOM",
+                "tag" => "ens_modification"
+            ),false),
+            "BFMW_MAIL_BINDING" => Application::$globalHelpers->paramGenerator->generateInline("param",array(
+                "where" => CURRENT_ID,
+                "field" => "ENS_MAIL",
+                "tag" => "ens_modification"
+            ),false)
+        ]);
+
         $this->engine->generateCompleteHTML();
     }
 }

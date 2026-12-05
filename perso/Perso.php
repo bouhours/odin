@@ -11,13 +11,12 @@
 namespace perso;
 
 use bfmw\Application;
+use Override;
 
 class Perso extends Application
 {
 
-    /**
-     * @inheritDoc
-     */
+    #[Override]
     public function run(): void
     {
         $this->makeGenerator("bfmw\\generators\\OverallHeader",[$this,true,true,__DIR__,"../odin_v2"]);
@@ -26,9 +25,7 @@ class Perso extends Application
         $this->makeGenerator("bfmw\\generators\\OverallFooter",[$this]);
     }
 
-    /**
-     * @inheritDoc
-     */
+    #[Override]
     public function getFavIcon(): string
     {
         return "../odin_v2/images/favicon.ico";

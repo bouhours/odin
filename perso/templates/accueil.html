@@ -1,23 +1,31 @@
-
-<!--
-  ~ Author: Cédric BOUHOURS
-  ~ This code is provided under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.
-  ~ Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
-  ~ NonCommercial — You may not use the material for commercial purposes.
-  ~ NoDerivatives — If you remix, transform, or build upon the material, you may not distribute the modified material.
-  ~ No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
-  -->
-
 <div class="main">
-    <div class="maximal">
-        <span>{CLIENT_IP}</span><br/>
-        <span>{EMPLOYEE_ID}</span><br/>
-        <span>{MAIL}</span><br/>
-        <span>{PRENOM}</span><br/>
-        <span>{NOM_COMPLET}</span><br/>
-        <span>{LOGIN}</span><br/>
-        <span>{AFFILIATION}</span><br/>
-        <span>{NOM_FAMILLE}</span><br/>
-        <span>{IS_ADMIN}</span><br/>
+    <div class="limited">
+        <fieldset>
+            <legend>Informations récupérées de la connexion : </legend>
+            <span>Nom de famille&nbsp;:</span>
+            <span class="green">{NOM_FAMILLE}</span><br/>
+            <span>Prénom&nbsp;:</span>
+            <span class="green">{PRENOM}</span><br/>
+            <span>Nom complet&nbsp;:</span>
+            <span class="green">{NOM_COMPLET}</span><br/>
+            <span>Mail&nbsp;:</span>
+            <span class="green">{MAIL}</span><br/>
+            <span>Affiliation&nbsp;:</span>
+            <span class="green">{AFFILIATION}</span><br/>
+        </fieldset>
+        <fieldset>
+            <legend>Informations affichées par Odin : </legend>
+            <!-- IF IS_ADMIN -->
+            <span class="green">ADMINISTRATEUR</span><br/>
+            <!-- ENDIF -->
+            <label for="id_ens_nom_famille">Nom de famille&nbsp;:</label>
+            <input type="text" id="id_ens_nom_famille" value="{ENS_NOM_DE_FAMILLE}" data-bfmw-binding  {TOKEN_CSRF_PARAM} {BFMW_FAMILLE_BINDING} /><br/>
+            <label for="id_ens_prenom">Prénom&nbsp;:</label>
+            <input type="text" id="id_ens_prenom" value="{ENS_PRENOM}" data-bfmw-binding  {TOKEN_CSRF_PARAM} {BFMW_PRENOM_BINDING} /><br/>
+            <label for="id_ens_nom">Nom complet&nbsp;:</label>
+            <input type="text" id="id_ens_nom" value="{ENS_NOM}" data-bfmw-binding  {TOKEN_CSRF_PARAM} {BFMW_NOM_BINDING}/><br/>
+            <label for="id_ens_mail">Mail&nbsp;:</label>
+            <input type="text" id="id_ens_mail" value="{ENS_MAIL}" data-bfmw-binding  {TOKEN_CSRF_PARAM} {BFMW_MAIL_BINDING}/><br/>
+        </fieldset>
     </div>
 </div>

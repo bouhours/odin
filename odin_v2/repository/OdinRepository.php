@@ -13,12 +13,17 @@ use bfmw\Application;
 use bfmw\repository\AbstractRepository;
 
 /**
- * Base repository that wires Odin repositories to the shared data helpers.
+ * Base repository for Odin-specific data access implementations.
+ *
+ * Provides a common foundation for repositories that rely on the application's
+ * configured data helper services through the underlying abstract repository.
  */
-class OdinRepository extends AbstractRepository
+abstract class OdinRepository extends AbstractRepository
 {
     /**
-     * Initializes the repository with the globally configured database helper.
+     * Initializes the instance using the application's configured data helpers.
+     *
+     * @return void
      */
     public function __construct()
     {

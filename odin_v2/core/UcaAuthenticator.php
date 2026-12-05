@@ -13,19 +13,27 @@ namespace odin_v2\core;
 
 use bfmw\core\SimpleCAS;
 use Exception;
+use Override;
 
 /**
- * Authenticates users via the UCA CAS server, with a development fallback.
+ * Provides UCA-specific authentication using CAS in production and a configured development identity locally.
+ *
+ * Extends the base Odin authenticator to resolve the current user from the UCA CAS service, reuse a
+ * previously stored CAS authentication result from the session when present, or build a local development
+ * user profile from environment configuration.
  */
 class UcaAuthenticator extends OdinAuthenticator
 {
 
     /**
-     * Authenticates against the UCA CAS server or falls back to a local user
-     * when running in a development environment.
+     * Authenticates the current user through CAS or creates a development user when running locally.
      *
-     * @return array|false An array containing the CAS login on success, false on failure.
+     * Starts a session when needed, reuses a stored CAS authentication result when available, and clears
+     * temporary session authentication data after reuse.
+     *
+     * @return array|false Authenticated user data and attributes, or false if CAS authentication fails.
      */
+    #[Override]
     public function authenticate(): array|false
     {
         if ($_SERVER['SERVER_NAME'] !== getenv("LOCALHOST")) {

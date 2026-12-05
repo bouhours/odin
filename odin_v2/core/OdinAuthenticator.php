@@ -12,27 +12,59 @@ namespace odin_v2\core;
 
 use bfmw\core\Authenticator;
 use odin_v2\repository\Autorisations;
+use Override;
 
+/**
+ * Provides an abstract authentication adapter for Odin authorization data.
+ *
+ * Handles identity lookup, registration checks, administrator status detection,
+ * and persistence of selected authenticated user attributes into the session.
+ */
 abstract class OdinAuthenticator extends Authenticator
 {
+
+    /**
+     * Determines whether the current identity has administrator privileges.
+     *
+     * @return bool True when the current identity is marked as an administrator, false otherwise.
+     */
+    #[Override]
     public function isAdmin(): bool
     {
-        foreach (new Autorisations()->getIdentite() as $auth) {
-            return $auth['AUTH_IS_ADMIN'] === true;
-        }
+        return new Autorisations()->getIdentite()['AUTH_IS_ADMIN']??false === true;
     }
 
+
+    /**
+     * Determines whether an identity is currently registered.
+     *
+     * @return bool True when an identity is available, false otherwise.
+     */
+    #[Override]
     public function isRegistered(): bool
     {
-        return true;
+        return !empty(new Autorisations()->getIdentite());
     }
 
+    /**
+     * Identifies the authorization data associated with the given unique identifier.
+     *
+     * @param string $uid Unique identifier used for identification.
+     * @return array|false Authorization data as an array, or false if identification fails.
+     */
     public function identification(string $uid): array|false
     {
         return new Autorisations()->identifier($uid);
     }
 
 
+    /**
+     * Stores authenticated user identity attributes in the session.
+     *
+     * @param array $data User data containing an attributes array with identity, contact, network, and affiliation values.
+     * @return void
+     */
+    #[Override]
     public function saveAsSession(array $data): void
     {
         $_SESSION["WHOAMI"]["LOGIN"] = $data['attributes']['uid'];
