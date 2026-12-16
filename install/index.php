@@ -8,11 +8,20 @@
  * No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
  */
 
-header('Content-type: text/html; charset=UTF-8');
-header("Content-Security-Policy: default-src 'self';");
-header("X-Frame-Options: deny");
-header("X-Content-Type-Options: nosniff");
-header("X-XSS-Protection: 1; mode=block");
-header("Strict-Transport-Security: max-age=259200; includeSubDomains; preload;");
-http_response_code(403);
-exit('Forbidden');
+use bfmw\Application;
+use install\core\InstallDB;
+use install\Install;
+use install\core\InstallAuthenticator;
+use install\core\InstallInterceptor;
+
+require_once __DIR__ . '/../vendor/autoload.php';
+
+
+try {
+    Application::init();
+    new Install('.env', new InstallAuthenticator(), 'perso', new InstallDB(), new InstallInterceptor());
+} catch (Exception $e) {
+    echo "Une erreur grave est survenue :&nbsp;";
+    echo $e->getMessage();
+    echo "<br/>N'hésitez pas à contacter l'administrateur si elle se reproduit.";
+}

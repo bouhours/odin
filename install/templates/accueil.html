@@ -1,0 +1,119 @@
+<div class="main">
+    <div class="limited">
+        <!-- BEGIN deja_installe -->
+        <p>
+            Bienvenue sur le portail applicatif ODIN v2.<br/>
+            L'installation a déjà eu lieu. Impossible de réinstaller.
+        </p>
+        <!-- END deja_installe -->
+        <!-- BEGIN no_step -->
+        <p>
+            Bienvenue sur le portail applicatif ODIN v2.<br/>
+            Avant de commencer, vous aurez besoin de connaître les éléments suivants.
+        </p>
+        <fieldset>
+            <legend class="green">Base de données MariaBD&nbsp;:</legend>
+            <span>Une base de données nommée odin_v2 doit exister. Attention, elle sera supprimée et recréée.</span><br/>
+            <span>Identifiant</span><br/>
+            <span>Mot de passe de base de données</span><br/>
+            <span>Hôte de base de données</span>
+        </fieldset>
+        <fieldset>
+            <legend class="green">LDAP (facultatif)&nbsp;:</legend>
+            <span>URI du serveur LDAP</span><br/>
+            <span>Identifiant LDAP</span><br/>
+            <span>Mot de passe de base LDAP</span>
+        </fieldset>
+        <fieldset>
+            <legend class="green">ADE (facultatif)&nbsp;:</legend>
+            <span>Jeton API ADE</span><br/>
+        </fieldset>
+
+        <p>Ces informations seront utilisées pour créer le fichier de configuration</p>
+        <!-- BEGIN ok_pour_la_suite -->
+        <a class="button" href="?p=Accueil{PARAMS}" {TOKEN_CSRF}  data-bfmw-method="POST" >Lancez l'installation</a>
+        <!-- END ok_pour_la_suite -->
+        <!-- BEGIN pas_ok_pour_la_suite -->
+        <span class="red">Attention, les dossiers ci-dessous ne sont pas ouverts en écriture.</span><br/>
+        <span>Il vous faut corriger les droits avant de pouvoir continuer.</span>
+        <ul>
+        <!-- END pas_ok_pour_la_suite -->
+        <!-- BEGIN un_dossier -->
+        <li class="green">{un_dossier.DOSSIER}</li>
+        <!-- END un_dossier -->
+        <!-- BEGIN pas_ok_pour_la_suite -->
+        </ul>
+        <!-- END pas_ok_pour_la_suite -->
+        <!-- END no_step -->
+
+        <!-- BEGIN first_step -->
+        <span class="red">*</span><span>&nbsp:&nbsp;champs obligatoires</span>
+        <form method="post" action="?p=Accueil">
+
+            <fieldset>
+                <legend>Application <span class="red">*</span></legend>
+                <div>
+                    <label for="userDEV" class="form-label">Identifiant virtuel pour développeur&nbsp;:</label>
+                    <input type="text"  placeholder="uid"  value="{bfmw_orig__USER_DEV}" name="_USER_DEV" id="userDEV" required />
+                </div>
+                <div>
+                    <label for="errorLogPath" class="form-label">Chemin fichier de log&nbsp;:</label>
+                    <input type="text"  placeholder="/tmp/error.log"  value="{bfmw_orig__ERROR_LOG_PATH}" name="_ERROR_LOG_PATH" id="errorLogPath" />
+                </div>
+                <input type="hidden" value="{SERVER_NAME}" name="_LOCALHOST" />
+                <input type="hidden" value="{APP_URL}" name="_APP_URL" />
+            </fieldset>
+            <fieldset>
+                <legend>Base de données MariaDB<span class="red">*</span></legend>
+                <div>
+                    <label for="db_database" class="form-label">Nom de la base de donnée&nbsp;:</label>
+                    <input type="text" value="odin_v2" id="db_database" disabled />
+                </div>
+                <div>
+                    <label for="db_user" class="form-label">Identifiant&nbsp;:</label>
+                    <input type="text" placeholder="Identifiant"  value="{bfmw_orig__DB_USER}" name="_DB_USER" id="db_user" required />
+                </div>
+                <div>
+                    <label for="db_pwd" class="form-label">Mot de passe&nbsp;:</label>
+                    <input type="password"  placeholder="mot de passe"  value="{bfmw_orig__DB_PWD}"  name="_DB_PWD" id="DB_PWD" autocomplete="false" spellcheck="false" required />
+                </div>
+                <div>
+                    <label for="db_server" class="form-label">Adresse de la base de données&nbsp;:</label>
+                    <input type="text" placeholder="localhost"   value="{bfmw_orig__DB_SERVER}" name="_DB_SERVER" id="db_server" required />
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>LDAP</legend>
+                <div>
+                    <label for="ldapUri" class="form-label">URI&nbsp;:</label>
+                    <input type="text" placeholder="ldap(s)://adresse:(389|636)"  value="{bfmw_orig__LDAP_URI}" name="_LDAP_URI" id="ldapUri" pattern="^(ldap(s)?:\/\/)(.)+(:\d+)?$"/>
+                </div>
+                <div>
+                    <label for="ldapLogin" class="form-label">Identifiant&nbsp;:</label>
+                    <input type="text" placeholder="Identifiant"  value="{bfmw_orig__LDAP_LOGIN}" name="_LDAP_LOGIN" id="ldapLogin" />
+                </div>
+                <div>
+                    <label for="ldapPwd" class="form-label">Mot de passe&nbsp;:</label>
+                    <input type="password" placeholder="Mot de passe"  value="{bfmw_orig__LDAP_PWD}" name="_LDAP_PWD" id="ldapPwd" autocomplete="false" spellcheck="false" />
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>ADE</legend>
+                <div>
+                    <label for="adeToken" class="form-label">Jeton API ADE&nbsp;:</label>
+                    <input type="text" placeholder="xxxxxxxx"  value="{bfmw_orig__ADE_TOKEN}" name="_ADE_TOKEN" id="adeToken" />
+                </div>
+            </fieldset>
+            <input type="submit" value="Continuer">
+            {TOKEN_CSRF}
+            {PARAMS}
+        </form>
+        <!-- END first_step -->
+
+        <!-- BEGIN second_step -->
+        <p>
+            INSTALLATION COMPLETE.
+        </p>
+        <!-- END second_step -->
+    </div>
+</div>

@@ -1,5 +1,6 @@
 {
   "require": {
-    "b_fmw/bfmw": "dev-main"
+    "b_fmw/bfmw": "dev-main",
+    "ext-mysqli": "*"
   }
 }

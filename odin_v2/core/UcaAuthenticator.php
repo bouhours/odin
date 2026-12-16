@@ -40,7 +40,7 @@ class UcaAuthenticator extends OdinAuthenticator
             $cas_host = 'ent.uca.fr';
             $cas_context = '/cas';
             $cas_port = 443;
-            $serviceUrl = getenv("APP_URL");
+            $serviceUrl = getenv("APP_URL") . getenv("APP_DIRECTORY");
 
             if (session_status() !== PHP_SESSION_ACTIVE) {
                 session_start();
